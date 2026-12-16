@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 20000,
+	"VersionName": "2.0.0",
+	"FriendlyName": "Runtime Vertex Paint",
+	"Description": "High-performance runtime static mesh vertex painting, blending, spatial queries, binary snapshots, undo/redo, and multiplayer replication.",
+	"Category": "Rendering",
+	"CreatedBy": "Faruk Yildirim (Thyke)",
+	"CreatedByURL": "https://github.com/Thyke",
+	"DocsURL": "https://github.com/Thyke/RuntimeVertexPaint",
+	"MarketplaceURL": "",
+	"SupportURL": "https://github.com/Thyke/RuntimeVertexPaint/issues",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "RuntimeVertexPaint",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
